@@ -1,5 +1,5 @@
 # Ex. No. 5 - SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE
-### DATE:5/12/2026 
+### DATE: 5/12/2026 
 
 ## AIM:
 ### To simulate the construction of cartesian 3D printer and to get in-depth knowledge of mechatronics of cartesian 3D printers.
@@ -53,6 +53,7 @@
 
 ### Y-axis Assembly
 <img width="1299" height="742" alt="{E308C445-B955-4585-9B4D-65F38AA18A40}" src="https://github.com/user-attachments/assets/a1366d25-a627-4451-879e-b9263dba06f1" />
+
 ### Z-axis Assembly
 <img width="1296" height="728" alt="{6FDC02B5-542E-488C-8B8E-E8C8EC1D5D7B}" src="https://github.com/user-attachments/assets/512a3feb-3277-4b84-a23f-dcefedf86876" />
 
